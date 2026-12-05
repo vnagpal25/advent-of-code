@@ -21,16 +21,16 @@ def main():
     print(f"{'='*60}")
     print("Part 1")
     if SAMPLE:
-        print(part1(sample))
+        print(f"Part 1, Sample input: {part1(sample)}")
     if PUZZLE:
-        print(part1(input))
+        print(f"Part 1, Puzzle input: {part1(input)}")
 
     print(f"{'='*60}")
     print("Part 2")
     if SAMPLE:
-        print(part2(sample))
+        print(f"Part 2, Sample input: {part2(sample)}")
     if PUZZLE:
-        print(part2(input))
+        print(f"Part 2, Puzzle input: {part2(input)}")
 
 
 if __name__ == "__main__":
